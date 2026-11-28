@@ -42,4 +42,3 @@ Output is always a 1-D finite `float32` array of exactly 80000 samples within [-
 ## AI disclosure
 
 This code was written with the assistance of an AI tool (Anthropic Claude).
-See `technical_report.pdf` in the submission for details.
